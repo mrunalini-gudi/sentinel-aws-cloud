@@ -1,0 +1,31 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.csv
+credentials
+.aws/
+
+# Terraform state and variables (state can contain secrets)
+*.tfstate
+*.tfstate.*
+.terraform/
+*.tfvars
+crash.log
+
+# Contains your account id
+iam/policy.rendered.json
+
+# Python and Jupyter
+venv/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

@@ -1,0 +1,3 @@
+SYNTHETIC SAMPLE for the cloud lab. This is not the official text. Replace it with the real document from your SENTINEL corpus.
+
+Case note (synthetic): high-value transfer at 02:10 from a new device. Device had been seen on three other customers this week. Customer unreachable; set to REVIEW, follow up next morning.
